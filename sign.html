@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up — HabitFlow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="sign.css" />
+</head>
+
+<body>
+
+    <!-- background glow orbs -->
+    <div class="bg-orb orb1"></div>
+    <div class="bg-orb orb2"></div>
+    <div class="bg-orb orb3"></div>
+
+    <div class="page-wrap">
+
+        <!-- left panel -->
+        <aside class="side-panel fade-up d1">
+            <div class="logo">HabitFlow</div>
+
+            <div class="side-copy">
+                <h2 class="side-title">Build habits that<br /><em>actually stick.</em></h2>
+                <p class="side-desc">Track, analyze, and level up your daily routines. 30 000+ people already growing.
+                </p>
+            </div>
+
+            <ul class="side-features">
+                <li class="sf-item fade-up d2">
+                    <span class="sf-icon">⚡</span>
+                    <span class="sf-text">Daily streaks & XP rewards</span>
+                </li>
+                <li class="sf-item fade-up d3">
+                    <span class="sf-icon">📊</span>
+                    <span class="sf-text">Deep analytics & insights</span>
+                </li>
+                <li class="sf-item fade-up d4">
+                    <span class="sf-icon">🎯</span>
+                    <span class="sf-text">Personalized goal tracking</span>
+                </li>
+            </ul>
+
+
+        </aside>
+
+        <!-- right panel — form -->
+        <main class="form-panel fade-up d2">
+            <div class="form-card">
+
+                <div class="form-head">
+                    <div class="badge">
+                        <span class="badge-dot"></span>Free forever
+                    </div>
+                    <h1 class="form-title">Create account</h1>
+                    <p class="form-sub">Start your streak today — no card needed.</p>
+
+                </div>
+
+                <form class="signup-form" id="signupForm">
+
+                    <div class="field-row two-cols">
+
+                        <div class="field fade-up d2">
+                            <label for="fname">First name</label>
+                            <div class="input-wrap">
+                                <svg class="inp-icon" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="7" r="3" stroke="currentColor" stroke-width="1.6" />
+                                    <path d="M4 17c0-3.314 2.686-6 6-6s6 2.686 6 6" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" />
+                                </svg>
+                                <input type="text" id="fname" name="fname" placeholder="Alex"
+                                    autocomplete="given-name" />
+                            </div>
+                        </div>
+                        <div class="error-box" id="errorBox">
+                            Заполните все поля
+                        </div>
+                        <div class="field fade-up d3">
+                            <label for="lname">Last name</label>
+                            <div class="input-wrap">
+                                <svg class="inp-icon" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="7" r="3" stroke="currentColor" stroke-width="1.6" />
+                                    <path d="M4 17c0-3.314 2.686-6 6-6s6 2.686 6 6" stroke="currentColor"
+                                        stroke-width="1.6" stroke-linecap="round" />
+                                </svg>
+                                <input type="text" id="lname" name="lname" placeholder="Smith"
+                                    autocomplete="family-name" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="field fade-up d3">
+                        <label for="email">Email</label>
+                        <div class="input-wrap">
+                            <svg class="inp-icon" viewBox="0 0 20 20" fill="none">
+                                <rect x="2" y="5" width="16" height="12" rx="2" stroke="currentColor"
+                                    stroke-width="1.6" />
+                                <path d="M2 8l8 5 8-5" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" />
+                            </svg>
+                            <input type="email" id="email" name="email" placeholder="alex@email.com"
+                                autocomplete="email" />
+                        </div>
+                    </div>
+
+                    <div class="field fade-up d4">
+                        <label for="password">Password</label>
+                        <div class="input-wrap">
+                            <svg class="inp-icon" viewBox="0 0 20 20" fill="none">
+                                <rect x="5" y="9" width="10" height="8" rx="2" stroke="currentColor"
+                                    stroke-width="1.6" />
+                                <path d="M7 9V7a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" />
+                            </svg>
+                            <input type="password" id="password" name="password" placeholder="Min. 8 characters"
+                                autocomplete="new-password" />
+
+                            <button type="button" class="eye-btn" aria-label="Toggle password">
+                                <svg viewBox="0 0 20 20" fill="none">
+                                    <ellipse cx="10" cy="10" rx="7" ry="4.5" stroke="currentColor" stroke-width="1.6" />
+                                    <circle cx="10" cy="10" r="2" fill="currentColor" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="strength-wrap" id="strengthWrap">
+                            <div class="strength-bar">
+                                <div class="strength-fill" id="sBar"></div>
+                            </div>
+                            <span class="strength-label" id="sLabel"></span>
+                        </div>
+                    </div>
+
+                    <div class="field fade-up d4">
+                        <label for="goal">My main goal</label>
+                        <div class="input-wrap select-wrap">
+                            <svg class="inp-icon" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 2l2.4 5L18 8l-4 3.9 1 5.6L10 15l-5 2.5 1-5.6L2 8l5.6-1L10 2z"
+                                    stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                            </svg>
+                            <select id="goal" name="goal">
+                                <option value="" disabled selected>Select your goal…</option>
+                                <option value="health">Health & Fitness</option>
+                                <option value="mindset">Mindset & Focus</option>
+                                <option value="learning">Learning & Growth</option>
+                                <option value="productivity">Productivity</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <svg class="chevron-ic" viewBox="0 0 16 16" fill="none">
+                                <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+
+
+
+                    <button type="submit" class="btn-submit fade-up d6" id="submitBtn">
+                        <span class="btn-label">Create my account</span>
+                        <svg class="btn-arrow" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12M11 5l5 5-5 5" stroke="white" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+
+                </form>
+            </div>
+        </main>
+
+    </div>
+    <script src="sign.js"></script>
+</body>
+
+</html>
